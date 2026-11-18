@@ -1,22 +1,22 @@
-2026-10-15 09:53:12,962 - Mock Version: 6.9
-2026-10-15 09:53:12,965 - Start(bootstrap): chroot init
-2026-10-15 09:53:12,973 - Start(bootstrap): cleaning package manager metadata
-2026-10-15 09:53:12,973 - Finish(bootstrap): cleaning package manager metadata
-2026-10-15 09:53:13,436 - Finish(bootstrap): chroot init
-2026-10-15 09:53:13,436 - Start: chroot init
-2026-10-15 09:53:13,441 - Start: unpacking root cache
-2026-10-15 09:53:14,793 - Finish: unpacking root cache
-2026-10-15 09:53:14,795 - Start: cleaning package manager metadata
-2026-10-15 09:53:14,799 - Finish: cleaning package manager metadata
-2026-10-15 09:53:15,157 - Start: dnf4 update
-2026-10-15 09:53:24,034 - Finish: dnf4 update
-2026-10-15 09:53:24,430 - Finish: chroot init
-2026-10-15 09:53:24,431 - Start: build phase for nginx-1.30.6-1.alma9.src.rpm
-2026-10-15 09:53:24,431 - Start: build setup for nginx-1.30.6-1.alma9.src.rpm
-2026-10-15 09:54:04,670 - Finish: build setup for nginx-1.30.6-1.alma9.src.rpm
-2026-10-15 09:54:04,670 - Start: rpmbuild nginx-1.30.6-1.alma9.src.rpm
-2026-10-15 09:54:04,672 - Start: Outputting list of installed packages
-2026-10-15 09:54:04,899 - Finish: Outputting list of installed packages
-2026-10-15 10:01:33,883 - Finish: rpmbuild nginx-1.30.6-1.alma9.src.rpm
-2026-10-15 10:01:34,371 - Finish: build phase for nginx-1.30.6-1.alma9.src.rpm
-2026-10-15 10:01:34,375 - Finish: run
+2026-11-19 02:22:46,721 - Mock Version: 6.9
+2026-11-19 02:22:46,725 - Start(bootstrap): chroot init
+2026-11-19 02:22:46,732 - Start(bootstrap): cleaning package manager metadata
+2026-11-19 02:22:46,738 - Finish(bootstrap): cleaning package manager metadata
+2026-11-19 02:22:47,435 - Finish(bootstrap): chroot init
+2026-11-19 02:22:47,436 - Start: chroot init
+2026-11-19 02:22:47,440 - Start: cleaning package manager metadata
+2026-11-19 02:22:47,638 - Finish: cleaning package manager metadata
+2026-11-19 02:22:48,239 - Start: installing minimal buildroot with dnf
+2026-11-19 02:24:32,842 - Finish: installing minimal buildroot with dnf
+2026-11-19 02:24:33,121 - Start: creating root cache
+2026-11-19 02:24:36,930 - Finish: creating root cache
+2026-11-19 02:24:36,941 - Finish: chroot init
+2026-11-19 02:24:37,135 - Start: build phase for nginx-1.30.7-1.alma9.src.rpm
+2026-11-19 02:24:37,135 - Start: build setup for nginx-1.30.7-1.alma9.src.rpm
+2026-11-19 02:26:36,101 - Finish: build setup for nginx-1.30.7-1.alma9.src.rpm
+2026-11-19 02:26:36,102 - Start: rpmbuild nginx-1.30.7-1.alma9.src.rpm
+2026-11-19 02:26:36,103 - Start: Outputting list of installed packages
+2026-11-19 02:26:36,377 - Finish: Outputting list of installed packages
+2026-11-19 02:37:51,138 - Finish: rpmbuild nginx-1.30.7-1.alma9.src.rpm
+2026-11-19 02:37:51,630 - Finish: build phase for nginx-1.30.7-1.alma9.src.rpm
+2026-11-19 02:37:51,632 - Finish: run
