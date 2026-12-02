@@ -368,7 +368,7 @@ pcre2-utf32-10.40-7.el9_8.x86_64 1791849022 558792 installed
 pcre2-utf16-10.40-7.el9_8.x86_64 1791849022 587536 installed
 llvm-filesystem-22.1.8-1.el9.x86_64 1787946672 0 installed
 libstdc++-devel-11.5.0-17.el9_9.alma.1.x86_64 1794498766 13578903 installed
-kernel-headers-5.14.0-741.26.1.el9_9.x86_64 1795427160 6735819 installed
+kernel-headers-5.14.0-741.27.1.el9_9.x86_64 1795523461 6735819 installed
 glibc-headers-2.34-290.el9_9.x86_64 1794450645 2181996 installed
 libxcrypt-devel-4.4.18-3.el9.x86_64 1644465890 31019 installed
 glibc-devel-2.34-290.el9_9.x86_64 1794450645 50288 installed

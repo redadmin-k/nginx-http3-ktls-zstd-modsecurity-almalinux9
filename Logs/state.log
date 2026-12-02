@@ -1,22 +1,22 @@
-2026-11-24 22:21:48,908 - Mock Version: 6.9
-2026-11-24 22:21:48,911 - Start(bootstrap): chroot init
-2026-11-24 22:21:48,919 - Start(bootstrap): cleaning package manager metadata
-2026-11-24 22:21:48,927 - Finish(bootstrap): cleaning package manager metadata
-2026-11-24 22:21:49,715 - Finish(bootstrap): chroot init
-2026-11-24 22:21:49,716 - Start: chroot init
-2026-11-24 22:21:49,722 - Start: unpacking root cache
-2026-11-24 22:21:51,480 - Finish: unpacking root cache
-2026-11-24 22:21:51,481 - Start: cleaning package manager metadata
-2026-11-24 22:21:51,573 - Finish: cleaning package manager metadata
-2026-11-24 22:21:52,216 - Start: dnf4 update
-2026-11-24 22:28:35,010 - Finish: dnf4 update
-2026-11-24 22:28:35,657 - Finish: chroot init
-2026-11-24 22:28:35,658 - Start: build phase for nginx-1.30.8-1.alma9.src.rpm
-2026-11-24 22:28:35,659 - Start: build setup for nginx-1.30.8-1.alma9.src.rpm
-2026-11-24 22:41:09,434 - Finish: build setup for nginx-1.30.8-1.alma9.src.rpm
-2026-11-24 22:41:09,434 - Start: rpmbuild nginx-1.30.8-1.alma9.src.rpm
-2026-11-24 22:41:09,436 - Start: Outputting list of installed packages
-2026-11-24 22:41:09,687 - Finish: Outputting list of installed packages
-2026-11-24 22:56:24,700 - Finish: rpmbuild nginx-1.30.8-1.alma9.src.rpm
-2026-11-24 22:56:25,185 - Finish: build phase for nginx-1.30.8-1.alma9.src.rpm
-2026-11-24 22:56:25,191 - Finish: run
+2026-12-02 00:40:15,470 - Mock Version: 6.9
+2026-12-02 00:40:15,491 - Start(bootstrap): chroot init
+2026-12-02 00:40:15,531 - Start(bootstrap): cleaning package manager metadata
+2026-12-02 00:40:15,548 - Finish(bootstrap): cleaning package manager metadata
+2026-12-02 00:40:17,593 - Finish(bootstrap): chroot init
+2026-12-02 00:40:17,598 - Start: chroot init
+2026-12-02 00:40:17,628 - Start: unpacking root cache
+2026-12-02 00:40:28,817 - Finish: unpacking root cache
+2026-12-02 00:40:28,825 - Start: cleaning package manager metadata
+2026-12-02 00:40:28,953 - Finish: cleaning package manager metadata
+2026-12-02 00:40:31,692 - Start: dnf4 update
+2026-12-02 00:42:03,232 - Finish: dnf4 update
+2026-12-02 00:42:04,805 - Finish: chroot init
+2026-12-02 00:42:04,814 - Start: build phase for nginx-1.30.8-2.alma9.src.rpm
+2026-12-02 00:42:04,814 - Start: build setup for nginx-1.30.8-2.alma9.src.rpm
+2026-12-02 00:43:58,406 - Finish: build setup for nginx-1.30.8-2.alma9.src.rpm
+2026-12-02 00:43:58,406 - Start: rpmbuild nginx-1.30.8-2.alma9.src.rpm
+2026-12-02 00:43:58,408 - Start: Outputting list of installed packages
+2026-12-02 00:43:59,721 - Finish: Outputting list of installed packages
+2026-12-02 01:04:17,343 - Finish: rpmbuild nginx-1.30.8-2.alma9.src.rpm
+2026-12-02 01:04:18,056 - Finish: build phase for nginx-1.30.8-2.alma9.src.rpm
+2026-12-02 01:04:18,065 - Finish: run

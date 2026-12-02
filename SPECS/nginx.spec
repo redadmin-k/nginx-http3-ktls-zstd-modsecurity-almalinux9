@@ -91,7 +91,7 @@ Requires(pre): shadow-utils
 # end of distribution specific definitions
 
 %define base_version 1.30.8
-%define base_release 1%{?dist}
+%define base_release 2%{?dist}
 
 %define bdir %{_builddir}/%{name}-%{base_version}
 
@@ -119,7 +119,7 @@ Source7: nginx-debug.service
 Source8: nginx.copyright
 Source9: nginx.check-reload.sh
 Source10: https://github.com/tokers/zstd-nginx-module/archive/refs/tags/0.1.1.tar.gz
-Source11: https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz
+Source11: https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz
 Source12: https://github.com/owasp-modsecurity/ModSecurity-nginx/archive/refs/tags/v1.0.4.tar.gz
 
 License: 2-clause BSD-like license
@@ -173,7 +173,7 @@ test -f /opt/modsecurity/lib64/libmodsecurity.so
     --with-cc-opt="%{WITH_CC_OPT}" \
     --with-ld-opt="%{WITH_LD_OPT}" \
     --with-debug \
-    --with-openssl=openssl-3.5.9 \
+    --with-openssl=openssl-3.5.10 \
     --with-openssl-opt=enable-ktls
 
 make %{?_smp_mflags}
@@ -182,7 +182,7 @@ make %{?_smp_mflags}
 ./configure %{BASE_CONFIGURE_ARGS} \
     --with-cc-opt="%{WITH_CC_OPT}" \
     --with-ld-opt="%{WITH_LD_OPT}" \
-    --with-openssl=openssl-3.5.9 \
+    --with-openssl=openssl-3.5.10 \
     --with-openssl-opt=enable-ktls
 make %{?_smp_mflags}
 
@@ -362,6 +362,10 @@ if [ $1 -ge 1 ]; then
 fi
 
 %changelog
+* Wed Dec 02 2026 Akiyoshi Kurita - 1.30.8-2
+- Update OpenSSL to 3.5.10
+- Rebuild nginx with OpenSSL 3.5.10 to address security vulnerabilities
+
 * Tue Nov 24 2026 Akiyoshi Kurita - 1.30.8-1
 - Update to nginx 1.30.8
 - Fix excessive CPU usage when using ssl_early_data (CVE-2026-132779)
