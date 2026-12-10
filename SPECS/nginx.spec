@@ -90,8 +90,8 @@ Requires(pre): shadow-utils
 
 # end of distribution specific definitions
 
-%define base_version 1.30.8
-%define base_release 2%{?dist}
+%define base_version 1.30.9
+%define base_release 1%{?dist}
 
 %define bdir %{_builddir}/%{name}-%{base_version}
 
@@ -362,6 +362,15 @@ if [ $1 -ge 1 ]; then
 fi
 
 %changelog
+* Thu Dec 10 2026 Akiyoshi Kurita <weibu@redadmin.org> - 1.30.9-1
+- Update nginx to 1.30.9 stable release.
+- Fix use-after-free in request body handling (CVE-2026-137663).
+- Fix TLS 1.3 keepalive segmentation fault (CVE-2026-141128).
+- Fix buffer overflow in FastCGI, SCGI and uWSGI header processing (CVE-2026-141132).
+- Fix uninitialized memory disclosure via $document_root (CVE-2026-141133).
+- Fix HTTP/3 use-after-free in OCSP handling (CVE-2026-141135).
+- Fix buffer overflow in ngx_http_mp4_module (CVE-2026-141138).
+
 * Wed Dec 02 2026 Akiyoshi Kurita - 1.30.8-2
 - Update OpenSSL to 3.5.10
 - Rebuild nginx with OpenSSL 3.5.10 to address security vulnerabilities

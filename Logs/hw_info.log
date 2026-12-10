@@ -47,11 +47,11 @@ Vulnerability Vmscape:                   Not affected
 
 Memory:
                total        used        free      shared  buff/cache   available
-Mem:           3.6Gi       715Mi       905Mi        26Mi       2.3Gi       2.9Gi
+Mem:           3.6Gi       764Mi       1.5Gi        18Mi       1.6Gi       2.8Gi
 Swap:          3.9Gi          0B       3.9Gi
 
 
 Storage (chroot, cache_topdir):
 Filesystem     Type  Size  Used Avail Use% Mounted on
-/dev/vda3      xfs    49G   12G   38G  23% /
-/dev/vda3      xfs    49G   12G   38G  23% /
+/dev/vda3      xfs    49G   12G   37G  24% /
+/dev/vda3      xfs    49G   12G   37G  24% /
